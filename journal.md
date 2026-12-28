@@ -29,3 +29,12 @@ I started with finding all of the components in KiCad and connecting them in the
 <img width="647" height="328" alt="image" src="https://github.com/user-attachments/assets/42b361cf-7a13-4d80-bf6d-6ac55855cb7e" />
 
 **Total time spent: 1.5 hours**
+
+# December 27: Assembling all of the components in Onshape for case modeling
+
+Adjusting from Inventor (what I mainly use for modeling) to Onshape was a slight learning curve, but not nearly as much as I expected, and I feel like I can say that I'm decently confident in my use of it at this point. I imported the PCB STEP file into Onshape, then put it in an assembly and fixed its position so it wouldn't move around. Afterwards, I found the STEP files for the switches, keycaps, display, knob, and USB all from GrabCAD and put the whole thing together in the assembly. The only thing I had to make myself (partially) here was the plate for the switches, but that was just as simple as finding a plate generator online, uploading the .dtx file into Onshape and extruding it 1.5 mm, and putting it underneath the switches. I will for sure put a piece of foam or some other material underneath the screen so that it doesn't snap off during usage & or storage later on.
+
+<img width="1896" height="842" alt="image" src="https://github.com/user-attachments/assets/1cd37c59-69ba-4453-83a7-81575a47ce4c" />
+<img width="1747" height="935" alt="image" src="https://github.com/user-attachments/assets/c8825c3a-e8b0-4e98-b914-d8e810b0a9f2" />
+
+**Total time spent: 1.5 hours**
