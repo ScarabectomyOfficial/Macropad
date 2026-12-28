@@ -1,1 +1,31 @@
+---
+title: 6 key macropad with oled & knob
+author: Sebastian Foroughi
+description: A multiuse 6 key macropad with an oled display and knob to use controls.
+created_at: 2026-12-24
+---
 
+# December 24: Brainstorming
+
+Spent an hour or so thinking about what exactly I wanted in this macropad. After going back and forth about layouts, I decided on 6 keys in the 3x2 orientation. I also wanted to end up adding an oled display and a knob to control things on that display (potentially like music controls, different keybinds for the keys, etc.) 
+
+**Total time spent: 1 hour**
+
+# December 25: Modeling/designing
+
+After watching some tutorials, I spent almost half an hour trying to figure out how to get marbastlib into my KiCad, then started working on the schematics of the PCB on KiCad. I decided to go with soldered keys for less complexity. I also only started with making the keys and saved doing the more complex stuff (screens and controls) for later, as I'm still getting a hang of KiCad. Though, I finished the keys part of the PCB. I ended up with a decent few errors with my PCB at the end and spent about an hour fixing them.
+
+<img width="1266" height="713" alt="image" src="https://github.com/user-attachments/assets/6c2b37af-f95b-451a-89b7-1d71f28288e3" />
+<img width="1794" height="907" alt="image" src="https://github.com/user-attachments/assets/a85f3208-e5a4-4bce-a61d-c58065333901" />
+
+**Total time spent: 3 hours**
+
+# December 26: Adding display and knob, wiring, & finishing up the board
+
+I started with finding all of the components in KiCad and connecting them in the Schematic Editor. Then, I assigned all of the footprints and exported all the two new parts to the PCB Editor. After realizing that I would have to make my board longer than I anticipated because of how much space the microcontroller took up along with the unnecessarily massive borders of the screen I originally was going to use, I replaced the screen with a longer one, so all of the extra space I had to use because of the microcontroller wouldn't be totally wasted. Because of all of the new parts and the fact that I was trying not to make a massive PCB, the wiring was pretty complicated since most connections were across each other (and on my first try I accidentally put the USB facing the oled instead of out to the right), but I got it done eventually as best as I could and ended up with no errors. Finally, I exported the PCB file in STEP so I can export the shape into Onshape for when I start working on the case, and as a ZIP file for manufacturing.
+
+<img width="1676" height="723" alt="image" src="https://github.com/user-attachments/assets/7c152494-bb92-43e2-9286-672ffe2b85fe" />
+<img width="1887" height="765" alt="image" src="https://github.com/user-attachments/assets/491fc7f7-6f53-4fe3-a553-68427901a0cb" />
+<img width="647" height="328" alt="image" src="https://github.com/user-attachments/assets/42b361cf-7a13-4d80-bf6d-6ac55855cb7e" />
+
+**Total time spent: 1.5 hours**
