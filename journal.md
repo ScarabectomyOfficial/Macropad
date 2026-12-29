@@ -38,3 +38,13 @@ Adjusting from Inventor (what I mainly use for modeling) to Onshape was a slight
 <img width="1747" height="935" alt="image" src="https://github.com/user-attachments/assets/c8825c3a-e8b0-4e98-b914-d8e810b0a9f2" />
 
 **Total time spent: 1.5 hours**
+
+# December 28: Modeling the case
+
+The main reason this ended up taking me so long was because I wanted to add a bunch of details to the case (chamfering, screw holes, component cutouts, etc..) But, I think it ended up pretty nice. I am not 100% sure that this will fit perfectly on the first go, as the case relative to the PCB in Onshape is slightly finicky and the PCB isn't completely exact to how it will be when I eventually get it manufactured and assembled, so I imagine there will be some slight editing I have to do to the case afterwards, but hopefully not a whole lot. I also left a bit of space underneath the screen for potentially some double sided tape I figure I'll put there when I assemble it. After finishing, I put together a list of all the parts I would need to buy.
+
+<img width="1863" height="1020" alt="image" src="https://github.com/user-attachments/assets/6a2a0044-8bad-4b74-b32d-95b6106adece" />
+<img width="1864" height="898" alt="image" src="https://github.com/user-attachments/assets/250f8433-f6d7-49fb-b29f-e10773d3afa4" />
+<img width="1185" height="868" alt="image" src="https://github.com/user-attachments/assets/c5a5ac04-f6fd-4201-9010-fb15ecf07120" />
+
+**Total time spent: 2.5 hours**
