@@ -48,3 +48,7 @@ The main reason this ended up taking me so long was because I wanted to add a bu
 <img width="1185" height="868" alt="image" src="https://github.com/user-attachments/assets/c5a5ac04-f6fd-4201-9010-fb15ecf07120" />
 
 **Total time spent: 2.5 hours**
+
+# December 29 - January 1: On vacation without access to a computer
+
+# January 2:
